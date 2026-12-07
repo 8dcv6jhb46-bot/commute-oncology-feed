@@ -13,6 +13,45 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ep 20 · Prostate emergencies and bone health, and variant histology in bladder cancer</title>
+      <guid isPermaLink="false">commute-oncology-ep20</guid>
+      <pubDate>Mon, 07 Dec 2026 21:58:03 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep20/ep20.m4a" length="21955248" type="audio/x-m4a"/>
+      <itunes:duration>3717</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>Prostate cancer emergencies and supportive care: NICE's rules for metastatic spinal cord compression, degarelix for spinal metastases and flare cover with an LHRH agonist, hypercalcaemia from the zoledronic acid licence, and bone protection (zoledronic acid in hormone-relapsed disease; NICE doesn't recommend denosumab). Then variant histology in bladder cancer: NICE's treatment rules are written for urothelial cancer, micropapillary and nested variants are high-risk non-muscle-invasive disease, and only the enfortumab vedotin with pembrolizumab form names variants.
+
+Chapters:
+0:00:00 Welcome
+0:03:31 Rewind
+0:07:22 Topic A: prostate emergencies and bone health
+0:20:57 Topic B: variant histology in bladder cancer
+0:30:31 Topic A: cases
+0:45:48 Topic B: cases
+0:53:44 Lightning round
+0:55:48 Case closed
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
+      <title>Ep 20 recap · Prostate emergencies and bone health, and variant histology in bladder cancer</title>
+      <guid isPermaLink="false">commute-oncology-ep20-recap</guid>
+      <pubDate>Mon, 07 Dec 2026 21:57:03 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep20/ep20-recap.m4a" length="3268399" type="audio/x-m4a"/>
+      <itunes:duration>576</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>Evening recap of Ep 20: seven questions, the Brodie case re-run, and the hooks.
+
+Chapters:
+0:00:00 Recap questions
+0:04:06 Case re-run
+0:06:13 Hooks
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
       <title>Ep 19 · From curative treatment to metastatic prostate cancer, and upper tract urothelial cancer</title>
       <guid isPermaLink="false">commute-oncology-ep19</guid>
       <pubDate>Thu, 03 Dec 2026 02:25:19 +0000</pubDate>
