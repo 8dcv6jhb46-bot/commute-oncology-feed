@@ -13,6 +13,45 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ep 21 · The castration drugs, and bladder preservation revisited</title>
+      <guid isPermaLink="false">commute-oncology-ep21</guid>
+      <pubDate>Wed, 09 Dec 2026 02:24:01 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep21/ep21.m4a" length="21984372" type="audio/x-m4a"/>
+      <itunes:duration>3737</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>The castration drugs from their licences: goserelin (an LHRH agonist with a testosterone surge and the licence's advice on flare cover), degarelix (an antagonist with no surge, which NICE recommends for spinal metastases) and bicalutamide (50 mg as cover, 150 mg alone under NICE's rule for men keeping sexual function), each with its drug block. Then a return visit to bladder preservation: mitomycin with fluorouracil as a prescription, BC2001's toxicity, both drug blocks, and NICE's after-care rule.
+
+Chapters:
+0:00:00 Welcome
+0:03:16 Rewind
+0:08:08 Topic A: the castration drugs
+0:22:11 Topic B: bladder preservation, a return visit
+0:31:42 Topic A: cases
+0:46:12 Topic B: cases
+0:53:47 Lightning round
+0:56:28 Case closed
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
+      <title>Ep 21 recap · The castration drugs, and bladder preservation revisited</title>
+      <guid isPermaLink="false">commute-oncology-ep21-recap</guid>
+      <pubDate>Wed, 09 Dec 2026 02:23:01 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep21/ep21-recap.m4a" length="3014625" type="audio/x-m4a"/>
+      <itunes:duration>543</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>The castration drugs from their licences: goserelin (an LHRH agonist with a testosterone surge and the licence's advice on flare cover), degarelix (an antagonist with no surge, which NICE recommends for spinal metastases) and bicalutamide (50 mg as cover, 150 mg alone under NICE's rule for men keeping sexual function), each with its drug block. Then a return visit to bladder preservation: mitomycin with fluorouracil as a prescription, BC2001's toxicity, both drug blocks, and NICE's after-care rule.
+
+Chapters:
+0:00:00 Recap questions
+0:04:44 Case re-run
+0:06:23 Hooks
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
       <title>Ep 20 · Prostate emergencies and bone health, and variant histology in bladder cancer</title>
       <guid isPermaLink="false">commute-oncology-ep20</guid>
       <pubDate>Mon, 07 Dec 2026 21:58:03 +0000</pubDate>
