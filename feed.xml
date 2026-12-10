@@ -13,6 +13,45 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ep 22 · Hormone-sensitive prostate cancer: prior treatment, comorbidity and frailty; non-clear-cell kidney cancer revisited</title>
+      <guid isPermaLink="false">commute-oncology-ep22</guid>
+      <pubDate>Thu, 10 Dec 2026 02:24:29 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep22/ep22.m4a" length="21998266" type="audio/x-m4a"/>
+      <itunes:duration>3745</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>Metastatic hormone-sensitive prostate cancer at tier 2: what earlier docetaxel and ADT open or close on the forms (enzalutamide, or abiraterone if high risk, within nine months), comorbidities that stand against docetaxel (with its drug block) or steer the tablet (seizures, warfarin, heart and liver), and performance status two (doublets, not the triplet). Then a return visit to non-clear-cell kidney cancer: the lenvatinib with everolimus form's note for papillary, chromophobe and X P eleven cancer, Aspen (sunitinib against everolimus, with everolimus's drug block), and the response data for papillary and chromophobe cancer.
+
+Chapters:
+0:00:00 Welcome
+0:03:20 Rewind
+0:08:14 Topic A: hormone-sensitive prostate cancer, the harder men
+0:20:13 Topic B: non-clear-cell kidney cancer, a return visit
+0:30:10 Topic A: cases
+0:45:47 Topic B: cases
+0:53:57 Lightning round
+0:56:16 Case closed
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
+      <title>Ep 22 recap · Hormone-sensitive prostate cancer: prior treatment, comorbidity and frailty; non-clear-cell kidney cancer revisited</title>
+      <guid isPermaLink="false">commute-oncology-ep22-recap</guid>
+      <pubDate>Thu, 10 Dec 2026 02:23:29 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep22/ep22-recap.m4a" length="3283415" type="audio/x-m4a"/>
+      <itunes:duration>580</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>Metastatic hormone-sensitive prostate cancer at tier 2: what earlier docetaxel and ADT open or close on the forms (enzalutamide, or abiraterone if high risk, within nine months), comorbidities that stand against docetaxel (with its drug block) or steer the tablet (seizures, warfarin, heart and liver), and performance status two (doublets, not the triplet). Then a return visit to non-clear-cell kidney cancer: the lenvatinib with everolimus form's note for papillary, chromophobe and X P eleven cancer, Aspen (sunitinib against everolimus, with everolimus's drug block), and the response data for papillary and chromophobe cancer.
+
+Chapters:
+0:00:00 Recap questions
+0:04:35 Case re-run
+0:06:30 Hooks
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
       <title>Ep 21 · The castration drugs, and bladder preservation revisited</title>
       <guid isPermaLink="false">commute-oncology-ep21</guid>
       <pubDate>Wed, 09 Dec 2026 02:24:01 +0000</pubDate>
