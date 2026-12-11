@@ -13,6 +13,43 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ep 23 · Mixed round: fifteen cases from episodes seventeen to twenty-two</title>
+      <guid isPermaLink="false">commute-oncology-ep23</guid>
+      <pubDate>Fri, 11 Dec 2026 02:30:04 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep23/ep23.m4a" length="21417753" type="audio/x-m4a"/>
+      <itunes:duration>3662</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>No new teaching: fifteen interleaved cases across prostate, kidney and bladder from the last two weeks, with every third case a twin. Retests the four recent corrections (abiraterone after docetaxel, two years of abiraterone before spread, cabazitaxel's order, enfortumab vedotin neuropathy figures), then a lightning round and the week's hooks.
+
+Chapters:
+0:00:00 Welcome
+0:01:46 Cases, part one
+0:20:53 Cases, part two
+0:38:36 Cases, part three
+0:51:02 Lightning round
+0:54:02 The week's hooks
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
+      <title>Ep 23 recap · Mixed round: fifteen cases from episodes seventeen to twenty-two</title>
+      <guid isPermaLink="false">commute-oncology-ep23-recap</guid>
+      <pubDate>Fri, 11 Dec 2026 02:29:04 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep23/ep23-recap.m4a" length="4124686" type="audio/x-m4a"/>
+      <itunes:duration>714</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>Seven questions from the morning's mixed round, a re-run of the second Mister Moss, and the week's hooks.
+
+Chapters:
+0:00:00 Recap questions
+0:07:08 Case re-run
+0:08:54 Hooks
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
       <title>Ep 22 · Hormone-sensitive prostate cancer: prior treatment, comorbidity and frailty; non-clear-cell kidney cancer revisited</title>
       <guid isPermaLink="false">commute-oncology-ep22</guid>
       <pubDate>Thu, 10 Dec 2026 02:24:29 +0000</pubDate>
