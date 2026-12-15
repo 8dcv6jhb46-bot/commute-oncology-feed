@@ -13,6 +13,45 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ep 25 · Living on ADT and a newer hormone drug, revisited; kidney cancer with few metastases, revisited</title>
+      <guid isPermaLink="false">commute-oncology-ep25</guid>
+      <pubDate>Tue, 15 Dec 2026 02:28:16 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep25/ep25.m4a" length="21580125" type="audio/x-m4a"/>
+      <itunes:duration>3712</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>A return visit to living on ADT and a newer hormone drug, organised as four checks: the heart (darolutamide's and enzalutamide's ischaemic heart disease warnings), other medicines (enzalutamide's month-long enzyme effect at the start and after stopping), seizures (darolutamide's 'consider stopping'), and the liver (darolutamide's permanent stop for idiosyncratic injury), plus where zoledronic acid fits beside the bisphosphonate rule. Then a return visit to kidney cancer with few metastases: Tang's stereotactic radiotherapy in place of systemic treatment, NHS England's new policy for SABR to the kidney itself, and the brain.
+
+Chapters:
+0:00:00 Welcome
+0:03:11 Rewind
+0:06:54 Topic A: living on ADT and a newer hormone drug, a return visit
+0:20:53 Topic B: kidney cancer with few metastases, a return visit
+0:30:12 Topic A: cases
+0:44:46 Topic B: cases
+0:52:49 Lightning round
+0:55:20 Case closed
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
+      <title>Ep 25 recap · Living on ADT and a newer hormone drug, revisited; kidney cancer with few metastases, revisited</title>
+      <guid isPermaLink="false">commute-oncology-ep25-recap</guid>
+      <pubDate>Tue, 15 Dec 2026 02:27:16 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep25/ep25-recap.m4a" length="3075378" type="audio/x-m4a"/>
+      <itunes:duration>546</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>A return visit to living on ADT and a newer hormone drug, organised as four checks: the heart (darolutamide's and enzalutamide's ischaemic heart disease warnings), other medicines (enzalutamide's month-long enzyme effect at the start and after stopping), seizures (darolutamide's 'consider stopping'), and the liver (darolutamide's permanent stop for idiosyncratic injury), plus where zoledronic acid fits beside the bisphosphonate rule. Then a return visit to kidney cancer with few metastases: Tang's stereotactic radiotherapy in place of systemic treatment, NHS England's new policy for SABR to the kidney itself, and the brain.
+
+Chapters:
+0:00:00 Recap questions
+0:03:54 Case re-run
+0:06:27 Hooks
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
       <title>Ep 24 · Castration-resistant prostate cancer after a newer hormone drug: frailty, contraindications and prior treatment; bladder cancer later lines revisited</title>
       <guid isPermaLink="false">commute-oncology-ep24</guid>
       <pubDate>Mon, 14 Dec 2026 02:29:24 +0000</pubDate>
