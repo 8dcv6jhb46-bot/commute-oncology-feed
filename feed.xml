@@ -13,6 +13,45 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ep 26 · Consent clinics: the darolutamide triplet, and avelumab with axitinib</title>
+      <guid isPermaLink="false">commute-oncology-ep26</guid>
+      <pubDate>Wed, 16 Dec 2026 02:29:20 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep26/ep26.m4a" length="20743320" type="audio/x-m4a"/>
+      <itunes:duration>3598</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>Two consent clinics. ADT with docetaxel and darolutamide for newly diagnosed high-volume metastatic hormone-sensitive prostate cancer: who it's for, Arasens's survival, how it's given, the side effects, neutropenic sepsis, monitoring and docetaxel's dose steps. Then avelumab with axitinib for favourable-risk kidney cancer: Javelin Renal 101, premedication, the liver, immune side effects, blood pressure and infusion reactions, with 'when it happens' cases for both.
+
+Chapters:
+0:00:00 Welcome
+0:03:06 Rewind
+0:07:09 Topic A: consenting for the triplet
+0:20:35 Topic B: consenting for avelumab with axitinib
+0:30:17 Topic A: cases, when it happens
+0:41:36 Topic B: cases, when it happens
+0:53:17 Lightning round
+0:55:35 Case closed
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
+      <title>Ep 26 recap · Consent clinics: the darolutamide triplet, and avelumab with axitinib</title>
+      <guid isPermaLink="false">commute-oncology-ep26-recap</guid>
+      <pubDate>Wed, 16 Dec 2026 02:28:20 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep26/ep26-recap.m4a" length="3085939" type="audio/x-m4a"/>
+      <itunes:duration>546</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>Two consent clinics. ADT with docetaxel and darolutamide for newly diagnosed high-volume metastatic hormone-sensitive prostate cancer: who it's for, Arasens's survival, how it's given, the side effects, neutropenic sepsis, monitoring and docetaxel's dose steps. Then avelumab with axitinib for favourable-risk kidney cancer: Javelin Renal 101, premedication, the liver, immune side effects, blood pressure and infusion reactions, with 'when it happens' cases for both.
+
+Chapters:
+0:00:00 Recap questions
+0:06:04 Case re-run
+0:07:24 Hooks
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
       <title>Ep 25 · Living on ADT and a newer hormone drug, revisited; kidney cancer with few metastases, revisited</title>
       <guid isPermaLink="false">commute-oncology-ep25</guid>
       <pubDate>Tue, 15 Dec 2026 02:28:16 +0000</pubDate>
