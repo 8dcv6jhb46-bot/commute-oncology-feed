@@ -13,6 +13,43 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ep 27 · Mixed round: fifteen cases on side effects from episodes twenty-four to twenty-six</title>
+      <guid isPermaLink="false">commute-oncology-ep27</guid>
+      <pubDate>Thu, 17 Dec 2026 02:29:29 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep27/ep27.m4a" length="20773866" type="audio/x-m4a"/>
+      <itunes:duration>3534</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>No new teaching: fifteen interleaved cases from this week, fourteen of them on what to do when a side effect appears: neutropenic sepsis and neuropathy on the darolutamide triplet, liver rises and infusion reactions on avelumab with axitinib, cabazitaxel's neutrophil floor and G-CSF, erdafitinib's phosphate and eyes, and enzalutamide's and darolutamide's licence rules. One SABR case for few kidney metastases, then a lightning round and the week's hooks.
+
+Chapters:
+0:00:00 Welcome
+0:02:02 Cases, part one
+0:19:55 Cases, part two
+0:34:52 Cases, part three
+0:49:15 Lightning round
+0:51:04 The week's hooks
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
+      <title>Ep 27 recap · Mixed round: fifteen cases on side effects from episodes twenty-four to twenty-six</title>
+      <guid isPermaLink="false">commute-oncology-ep27-recap</guid>
+      <pubDate>Thu, 17 Dec 2026 02:28:29 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep27/ep27-recap.m4a" length="3996874" type="audio/x-m4a"/>
+      <itunes:duration>702</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>Seven questions from the morning's mixed round, a re-run of Mister Adebayo's neuropathy on the triplet, and the week's hooks.
+
+Chapters:
+0:00:00 Recap questions
+0:04:36 Case re-run
+0:06:57 Hooks
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
       <title>Ep 26 · Consent clinics: the darolutamide triplet, and avelumab with axitinib</title>
       <guid isPermaLink="false">commute-oncology-ep26</guid>
       <pubDate>Wed, 16 Dec 2026 02:29:20 +0000</pubDate>
