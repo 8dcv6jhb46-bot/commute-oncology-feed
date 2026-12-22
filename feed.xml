@@ -13,6 +13,45 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ep 29 · Consent clinic: nivolumab with ipilimumab, and a return visit to bone protection in prostate cancer</title>
+      <guid isPermaLink="false">commute-oncology-ep29</guid>
+      <pubDate>Tue, 22 Dec 2026 02:34:39 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep29/ep29.m4a" length="20053798" type="audio/x-m4a"/>
+      <itunes:duration>3448</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>A consent clinic for nivolumab with ipilimumab in IMDC intermediate-risk kidney cancer: who it's for, Checkmate 214's survival, how it's given, what's common, the immune side effects organ by organ and the licence's withhold-or-stop rules, with 'when it happens' cases on diarrhoea, hypophysitis, thyroid and liver. Then a return visit to bone protection in hormone-relapsed prostate cancer: zoledronic acid's contraindications, kidney dosing and interactions, and denosumab's low calcium and jaw risk.
+
+Chapters:
+0:00:00 Welcome
+0:03:14 Rewind
+0:08:13 Topic A: consenting for nivolumab with ipilimumab
+0:21:41 Topic B: bone protection in prostate cancer, a return visit
+0:30:07 Topic A: cases, when it happens
+0:42:55 Topic B: cases, when it happens
+0:51:30 Lightning round
+0:53:34 Case closed
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
+      <title>Ep 29 recap · Consent clinic: nivolumab with ipilimumab, and a return visit to bone protection in prostate cancer</title>
+      <guid isPermaLink="false">commute-oncology-ep29-recap</guid>
+      <pubDate>Tue, 22 Dec 2026 02:33:39 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep29/ep29-recap.m4a" length="3669524" type="audio/x-m4a"/>
+      <itunes:duration>642</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>A consent clinic for nivolumab with ipilimumab in IMDC intermediate-risk kidney cancer: who it's for, Checkmate 214's survival, how it's given, what's common, the immune side effects organ by organ and the licence's withhold-or-stop rules, with 'when it happens' cases on diarrhoea, hypophysitis, thyroid and liver. Then a return visit to bone protection in hormone-relapsed prostate cancer: zoledronic acid's contraindications, kidney dosing and interactions, and denosumab's low calcium and jaw risk.
+
+Chapters:
+0:00:00 Recap questions
+0:06:38 Case re-run
+0:08:45 Hooks
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
       <title>Ep 28 · Consent clinics: enfortumab vedotin with pembrolizumab, and abiraterone with prednisolone</title>
       <guid isPermaLink="false">commute-oncology-ep28</guid>
       <pubDate>Mon, 21 Dec 2026 02:34:11 +0000</pubDate>
