@@ -13,6 +13,45 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ep 30 · Consent clinics: gemcitabine with cisplatin for bladder cancer, and the newer hormone drugs for low-volume prostate cancer</title>
+      <guid isPermaLink="false">commute-oncology-ep30</guid>
+      <pubDate>Wed, 23 Dec 2026 02:36:23 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep30/ep30.m4a" length="20705797" type="audio/x-m4a"/>
+      <itunes:duration>3511</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>A consent clinic for gemcitabine with cisplatin before cystectomy: NICE's offer, the five-year survival gain, how it's given, cisplatin's kidney and hearing checks and gemcitabine's count thresholds, with carboplatin as the swap in metastatic disease. Then a consent clinic for enzalutamide, apalutamide or darolutamide in low-volume metastatic hormone-sensitive prostate cancer: who the forms allow, the trials, and how seizures, rashes, the heart and drug interactions differ. 'When it happens' cases on creatinine, tinnitus, platelets, seizures, rosuvastatin, rash and warfarin.
+
+Chapters:
+0:00:00 Welcome
+0:03:13 Rewind
+0:08:22 Topic A: consenting for gemcitabine with cisplatin
+0:20:04 Topic B: consenting for a newer hormone drug
+0:30:19 Topic A: cases, when it happens
+0:40:28 Topic B: cases, when it happens
+0:52:29 Lightning round
+0:53:28 Case closed
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
+      <title>Ep 30 recap · Consent clinics: gemcitabine with cisplatin for bladder cancer, and the newer hormone drugs for low-volume prostate cancer</title>
+      <guid isPermaLink="false">commute-oncology-ep30-recap</guid>
+      <pubDate>Wed, 23 Dec 2026 02:35:23 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep30/ep30-recap.m4a" length="3338853" type="audio/x-m4a"/>
+      <itunes:duration>586</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>A consent clinic for gemcitabine with cisplatin before cystectomy: NICE's offer, the five-year survival gain, how it's given, cisplatin's kidney and hearing checks and gemcitabine's count thresholds, with carboplatin as the swap in metastatic disease. Then a consent clinic for enzalutamide, apalutamide or darolutamide in low-volume metastatic hormone-sensitive prostate cancer: who the forms allow, the trials, and how seizures, rashes, the heart and drug interactions differ. 'When it happens' cases on creatinine, tinnitus, platelets, seizures, rosuvastatin, rash and warfarin.
+
+Chapters:
+0:00:00 Recap questions
+0:04:35 Case re-run
+0:07:30 Hooks
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
       <title>Ep 29 · Consent clinic: nivolumab with ipilimumab, and a return visit to bone protection in prostate cancer</title>
       <guid isPermaLink="false">commute-oncology-ep29</guid>
       <pubDate>Tue, 22 Dec 2026 02:34:39 +0000</pubDate>
