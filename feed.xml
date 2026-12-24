@@ -13,6 +13,43 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ep 31 · Mixed round: fifteen cases on side effects from episodes twenty-eight to thirty</title>
+      <guid isPermaLink="false">commute-oncology-ep31</guid>
+      <pubDate>Thu, 24 Dec 2026 02:27:06 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep31/ep31.m4a" length="20269601" type="audio/x-m4a"/>
+      <itunes:duration>3439</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>No new teaching: fifteen interleaved cases from this week's consent clinics, fourteen of them on what to do when a side effect appears: glucose, nerves and skin on enfortumab vedotin with pembrolizumab, liver rises and steroid cover on abiraterone, the gut and the glands on nivolumab with ipilimumab, a creatinine before cisplatin, and seizures on darolutamide and apalutamide. One zoledronic acid dosing case, then a lightning round and the week's hooks.
+
+Chapters:
+0:00:00 Welcome
+0:02:21 Cases, part one
+0:16:39 Cases, part two
+0:30:14 Cases, part three
+0:45:51 Lightning round
+0:48:06 The week's hooks
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
+      <title>Ep 31 recap · Mixed round: fifteen cases on side effects from episodes twenty-eight to thirty</title>
+      <guid isPermaLink="false">commute-oncology-ep31-recap</guid>
+      <pubDate>Thu, 24 Dec 2026 02:26:06 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-oncology-feed/releases/download/ep31/ep31-recap.m4a" length="4212659" type="audio/x-m4a"/>
+      <itunes:duration>734</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>Seven questions from the morning's mixed round, a re-run of Missus Quinn's creatinine before cisplatin, and the week's hooks.
+
+Chapters:
+0:00:00 Recap questions
+0:05:11 Case re-run
+0:08:01 Hooks
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not clinical advice: check current NICE, NHS England and local guidance.</description>
+    </item>
+    <item>
       <title>Ep 30 · Consent clinics: gemcitabine with cisplatin for bladder cancer, and the newer hormone drugs for low-volume prostate cancer</title>
       <guid isPermaLink="false">commute-oncology-ep30</guid>
       <pubDate>Wed, 23 Dec 2026 02:36:23 +0000</pubDate>
